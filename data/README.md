@@ -25,7 +25,7 @@ The original lead service line dataset is approximately 551 MiB and is not inclu
 - **Source:** NYC Department of Environmental Protection via NYC Open Data
 - **Reference year:** 2026
 - **Format:** GeoJSON
-- **Download URL:** [Insert original dataset URL]
+- **Download URL:** https://data.cityofnewyork.us/Environment/Lead-Service-Line-Location-Coordinates/jqfp-uff7/about_data
 - **Expected filename:** `Lead_Service_Line.geojson`
 - **Expected location:** `data/raw/Lead_Service_Line.geojson`
 
