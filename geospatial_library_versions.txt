@@ -1,0 +1,2 @@
+          GEOS           GDAL         proj.4 GDAL_with_GEOS     USE_PROJ_H           PROJ 
+      "3.13.0"        "3.8.5"        "9.5.1"         "true"         "true"        "9.5.1" 
