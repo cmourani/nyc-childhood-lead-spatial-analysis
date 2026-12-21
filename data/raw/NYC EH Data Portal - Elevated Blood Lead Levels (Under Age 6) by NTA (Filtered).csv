@@ -1,0 +1,189 @@
+TimePeriod,GeoTypePretty,GeoTypeDesc,GeoID,GeoRank,BoroID,Borough,Geography,Area,Average annual number (5+ mcg/dL),Average number,Average annual number tested,"Rate (5+ mcg/dL) per 1,000 tested",Rate per 1000
+2019,NTA,Neighborhood Tabulation Area,6124,10,3,Manhattan,SoHo-TriBeCa-Civic Center-Little Italy,SoHo-TriBeCa-Civic Center-Little Italy  Manhattan,5,5,"1,030",4.9,4.9
+2019,NTA,Neighborhood Tabulation Area,8102,10,4,Queens,Springfield Gardens North,Springfield Gardens North  Queens,5,5,790,6.3,6.3
+2019,NTA,Neighborhood Tabulation Area,8141,10,4,Queens,Fresh Meadows-Utopia,Fresh Meadows-Utopia  Queens,5,5,530,9.4,9.4
+2019,NTA,Neighborhood Tabulation Area,6114,10,3,Manhattan,Lincoln Square,Lincoln Square  Manhattan,6,6,"1,240",4.9,4.9
+2019,NTA,Neighborhood Tabulation Area,8105,10,4,Queens,Rosedale,Rosedale  Queens,6,6,760,7.9,7.9
+2019,NTA,Neighborhood Tabulation Area,8103,10,4,Queens,Springfield Gardens South-Brookville,Springfield Gardens South-Brookville  Queens,6,6,740,8.1,8.1
+2019,NTA,Neighborhood Tabulation Area,8110,10,4,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel  Queens,6,6,500,12.0,12.0
+2019,NTA,Neighborhood Tabulation Area,8133,10,4,Queens,Cambria Heights,Cambria Heights  Queens,6,6,500,12.1,12.1
+2019,NTA,Neighborhood Tabulation Area,8121,10,4,Queens,Middle Village,Middle Village  Queens,6,6,"1,110",5.4,5.4
+2019,NTA,Neighborhood Tabulation Area,8162,10,4,Queens,Queensboro Hill,Queensboro Hill  Queens,6,6,"1,010",5.9,5.9
+2019,NTA,Neighborhood Tabulation Area,8505,10,5,Staten Island,New Springville-Bloomfield-Travis,New Springville-Bloomfield-Travis  Staten Island,6,6,"1,030",5.8,5.8
+2019,NTA,Neighborhood Tabulation Area,529,10,1,Bronx,Spuyten Duyvil-Kingsbridge,Spuyten Duyvil-Kingsbridge  Bronx,7,7,810,8.7,8.7
+2019,NTA,Neighborhood Tabulation Area,552,10,1,Bronx,Schuylerville-Throgs Neck-Edgewater Park,Schuylerville-Throgs Neck-Edgewater Park  Bronx,7,7,"1,070",6.5,6.5
+2019,NTA,Neighborhood Tabulation Area,4790,10,2,Brooklyn,East Williamsburg,East Williamsburg  Brooklyn,7,7,690,10.1,10.1
+2019,NTA,Neighborhood Tabulation Area,4764,10,2,Brooklyn,Prospect Heights,Prospect Heights  Brooklyn,7,7,530,13.2,13.2
+2019,NTA,Neighborhood Tabulation Area,6113,10,3,Manhattan,Hudson Yards-Chelsea-Flatiron-Union Square,Hudson Yards-Chelsea-Flatiron-Union Square  Manhattan,7,7,860,8.1,8.1
+2019,NTA,Neighborhood Tabulation Area,8118,10,4,Queens,Rego Park,Rego Park  Queens,7,7,920,7.6,7.6
+2019,NTA,Neighborhood Tabulation Area,8144,10,4,Queens,Glen Oaks-Floral Park-New Hyde Park,Glen Oaks-Floral Park-New Hyde Park  Queens,7,7,390,17.9,17.9
+2019,NTA,Neighborhood Tabulation Area,8130,10,4,Queens,Maspeth,Maspeth  Queens,7,7,"1,100",6.4,6.4
+2019,NTA,Neighborhood Tabulation Area,8152,10,4,Queens,East Flushing,East Flushing  Queens,7,7,"1,040",6.8,6.8
+2019,NTA,Neighborhood Tabulation Area,8536,10,5,Staten Island,Old Town-Dongan Hills-South Beach,Old Town-Dongan Hills-South Beach  Staten Island,7,7,580,12.1,12.1
+2019,NTA,Neighborhood Tabulation Area,8535,10,5,Staten Island,New Brighton-Silver Lake,New Brighton-Silver Lake  Staten Island,7,7,530,13.3,13.3
+2019,NTA,Neighborhood Tabulation Area,527,10,1,Bronx,Hunts Point,Hunts Point  Bronx,8,8,990,8.1,8.1
+2019,NTA,Neighborhood Tabulation Area,4709,10,2,Brooklyn,Brooklyn Heights-Cobble Hill,Brooklyn Heights-Cobble Hill  Brooklyn,8,8,540,14.8,14.8
+2019,NTA,Neighborhood Tabulation Area,4738,10,2,Brooklyn,DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill,DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill  Brooklyn,8,8,"1,220",6.6,6.6
+2019,NTA,Neighborhood Tabulation Area,6106,10,3,Manhattan,Manhattanville,Manhattanville  Manhattan,8,8,620,12.9,12.9
+2019,NTA,Neighborhood Tabulation Area,6131,10,3,Manhattan,Lenox Hill-Roosevelt Island,Lenox Hill-Roosevelt Island  Manhattan,8,8,"1,550",5.1,5.1
+2019,NTA,Neighborhood Tabulation Area,6127,10,3,Manhattan,Chinatown,Chinatown  Manhattan,8,8,"1,280",6.3,6.3
+2019,NTA,Neighborhood Tabulation Area,8106,10,4,Queens,Jamaica Estates-Holliswood,Jamaica Estates-Holliswood  Queens,8,8,850,9.4,9.4
+2019,NTA,Neighborhood Tabulation Area,8166,10,4,Queens,Laurelton,Laurelton  Queens,8,8,640,12.5,12.5
+2019,NTA,Neighborhood Tabulation Area,575,10,1,Bronx,Crotona Park East,Crotona Park East  Bronx,9,9,810,11.1,11.1
+2019,NTA,Neighborhood Tabulation Area,6109,10,3,Manhattan,Morningside Heights,Morningside Heights  Manhattan,9,9,810,11.2,11.2
+2019,NTA,Neighborhood Tabulation Area,8123,10,4,Queens,College Point,College Point  Queens,9,9,990,9.1,9.1
+2019,NTA,Neighborhood Tabulation Area,8156,10,4,Queens,Ozone Park,Ozone Park  Queens,9,9,870,10.3,10.3
+2019,NTA,Neighborhood Tabulation Area,8160,10,4,Queens,Kew Gardens,Kew Gardens  Queens,9,9,760,11.9,11.9
+2019,NTA,Neighborhood Tabulation Area,8508,10,5,Staten Island,Grymes Hill-Clifton-Fox Hills,Grymes Hill-Clifton-Fox Hills  Staten Island,9,9,840,10.7,10.7
+2019,NTA,Neighborhood Tabulation Area,509,10,1,Bronx,Soundview-Castle Hill-Clason Point-Harding Park,Soundview-Castle Hill-Clason Point-Harding Park  Bronx,10,10,"1,550",6.4,6.4
+2019,NTA,Neighborhood Tabulation Area,8112,10,4,Queens,Hammels-Arverne-Edgemere,Hammels-Arverne-Edgemere  Queens,10,10,"1,500",6.7,6.7
+2019,NTA,Neighborhood Tabulation Area,8138,10,4,Queens,Pomonok-Flushing Heights-Hillcrest,Pomonok-Flushing Heights-Hillcrest  Queens,10,10,"1,080",9.3,9.3
+2019,NTA,Neighborhood Tabulation Area,531,10,1,Bronx,Allerton-Pelham Gardens,Allerton-Pelham Gardens  Bronx,11,11,780,14.1,14.1
+2019,NTA,Neighborhood Tabulation Area,6128,10,3,Manhattan,Lower East Side,Lower East Side  Manhattan,11,11,"1,470",7.5,7.5
+2019,NTA,Neighborhood Tabulation Area,6133,10,3,Manhattan,East Harlem South,East Harlem South  Manhattan,11,11,"1,380",8.0,8.0
+2019,NTA,Neighborhood Tabulation Area,8107,10,4,Queens,Hollis,Hollis  Queens,11,11,830,13.2,13.2
+2019,NTA,Neighborhood Tabulation Area,8143,10,4,Queens,Bellerose,Bellerose  Queens,11,11,630,17.4,17.4
+2019,NTA,Neighborhood Tabulation Area,4768,10,2,Brooklyn,Fort Greene,Fort Greene  Brooklyn,12,12,790,15.2,15.2
+2019,NTA,Neighborhood Tabulation Area,6101,10,3,Manhattan,Marble Hill-Inwood,Marble Hill-Inwood  Manhattan,12,12,"1,500",8.0,8.0
+2019,NTA,Neighborhood Tabulation Area,8171,10,4,Queens,Old Astoria,Old Astoria  Queens,12,12,940,12.8,12.8
+2019,NTA,Neighborhood Tabulation Area,8172,10,4,Queens,Steinway,Steinway  Queens,12,12,"1,430",8.4,8.4
+2019,NTA,Neighborhood Tabulation Area,549,10,1,Bronx,Pelham Parkway,Pelham Parkway  Bronx,13,13,"1,100",11.8,11.8
+2019,NTA,Neighborhood Tabulation Area,503,10,1,Bronx,Eastchester-Edenwald-Baychester,Eastchester-Edenwald-Baychester  Bronx,13,13,"1,070",12.1,12.1
+2019,NTA,Neighborhood Tabulation Area,6123,10,3,Manhattan,West Village,West Village  Manhattan,13,13,730,17.8,17.8
+2019,NTA,Neighborhood Tabulation Area,8168,10,4,Queens,Queensbridge-Ravenswood-Long Island City,Queensbridge-Ravenswood-Long Island City  Queens,13,13,720,18.1,18.1
+2019,NTA,Neighborhood Tabulation Area,8151,10,4,Queens,Murray Hill,Murray Hill  Queens,13,13,"1,660",7.8,7.8
+2019,NTA,Neighborhood Tabulation Area,4745,10,2,Brooklyn,Georgetown-Marine Park-Bergen Beach-Mill Basin,Georgetown-Marine Park-Bergen Beach-Mill Basin  Brooklyn,14,14,"1,320",10.6,10.6
+2019,NTA,Neighborhood Tabulation Area,4733,10,2,Brooklyn,Carroll Gardens-Columbia Street-Red Hook,Carroll Gardens-Columbia Street-Red Hook  Brooklyn,14,14,"1,210",11.6,11.6
+2019,NTA,Neighborhood Tabulation Area,4721,10,2,Brooklyn,Seagate-Coney Island,Seagate-Coney Island  Brooklyn,14,14,"1,130",12.4,12.4
+2019,NTA,Neighborhood Tabulation Area,8119,10,4,Queens,Glendale,Glendale  Queens,14,14,"1,200",11.7,11.7
+2019,NTA,Neighborhood Tabulation Area,8150,10,4,Queens,Elmhurst-Maspeth,Elmhurst-Maspeth  Queens,14,14,"1,120",12.5,12.5
+2019,NTA,Neighborhood Tabulation Area,4776,10,2,Brooklyn,Greenpoint,Greenpoint  Brooklyn,15,15,700,21.4,21.4
+2019,NTA,Neighborhood Tabulation Area,6111,10,3,Manhattan,Central Harlem South,Central Harlem South  Manhattan,15,15,"1,070",14.0,14.0
+2019,NTA,Neighborhood Tabulation Area,8137,10,4,Queens,Kew Gardens Hills,Kew Gardens Hills  Queens,15,15,"1,720",8.7,8.7
+2019,NTA,Neighborhood Tabulation Area,501,10,1,Bronx,Claremont-Bathgate,Claremont-Bathgate  Bronx,16,16,"1,460",11.0,11.0
+2019,NTA,Neighborhood Tabulation Area,6135,10,3,Manhattan,Washington Heights North,Washington Heights North  Manhattan,16,16,"2,130",7.5,7.5
+2019,NTA,Neighborhood Tabulation Area,8127,10,4,Queens,East Elmhurst,East Elmhurst  Queens,16,16,"1,110",14.4,14.4
+2019,NTA,Neighborhood Tabulation Area,533,10,1,Bronx,Longwood,Longwood  Bronx,17,17,"1,140",15.0,15.0
+2019,NTA,Neighborhood Tabulation Area,517,10,1,Bronx,East Tremont,East Tremont  Bronx,18,18,"1,700",10.6,10.6
+2019,NTA,Neighborhood Tabulation Area,507,10,1,Bronx,Bronxdale,Bronxdale  Bronx,18,18,"1,360",13.2,13.2
+2019,NTA,Neighborhood Tabulation Area,506,10,1,Bronx,Belmont,Belmont  Bronx,18,18,"1,000",17.9,17.9
+2019,NTA,Neighborhood Tabulation Area,4726,10,2,Brooklyn,Gravesend,Gravesend  Brooklyn,18,18,"1,210",14.9,14.9
+2019,NTA,Neighborhood Tabulation Area,6112,10,3,Manhattan,Upper West Side,Upper West Side  Manhattan,18,18,"2,280",7.9,7.9
+2019,NTA,Neighborhood Tabulation Area,6134,10,3,Manhattan,East Harlem North,East Harlem North  Manhattan,18,18,"1,760",10.2,10.2
+2019,NTA,Neighborhood Tabulation Area,6104,10,3,Manhattan,Hamilton Heights,Hamilton Heights  Manhattan,18,18,"1,380",13.0,13.0
+2019,NTA,Neighborhood Tabulation Area,8176,10,4,Queens,Baisley Park,Baisley Park  Queens,18,18,"1,460",12.3,12.3
+2019,NTA,Neighborhood Tabulation Area,528,10,1,Bronx,Van Cortlandt Village,Van Cortlandt Village  Bronx,19,19,"1,900",10.0,10.0
+2019,NTA,Neighborhood Tabulation Area,4785,10,2,Brooklyn,East New York (Pennsylvania Ave),East New York (Pennsylvania Ave)  Brooklyn,19,19,"1,560",12.2,12.2
+2019,NTA,Neighborhood Tabulation Area,534,10,1,Bronx,Melrose South-Mott Haven North,Melrose South-Mott Haven North  Bronx,20,20,"1,790",11.1,11.1
+2019,NTA,Neighborhood Tabulation Area,4746,10,2,Brooklyn,Ocean Parkway South,Ocean Parkway South  Brooklyn,20,20,"1,070",18.7,18.7
+2019,NTA,Neighborhood Tabulation Area,8117,10,4,Queens,Forest Hills,Forest Hills  Queens,20,20,"2,650",7.5,7.5
+2019,NTA,Neighborhood Tabulation Area,8528,10,5,Staten Island,Port Richmond,Port Richmond  Staten Island,20,20,760,26.2,26.2
+2019,NTA,Neighborhood Tabulation Area,8512,10,5,Staten Island,Mariner's Harbor-Arlington-Port Ivory-Graniteville,Mariner's Harbor-Arlington-Port Ivory-Graniteville  Staten Island,20,20,"1,130",17.7,17.7
+2019,NTA,Neighborhood Tabulation Area,535,10,1,Bronx,Morrisania-Melrose,Morrisania-Melrose  Bronx,21,21,"1,730",12.1,12.1
+2019,NTA,Neighborhood Tabulation Area,540,10,1,Bronx,Fordham South,Fordham South  Bronx,21,21,"1,410",14.9,14.9
+2019,NTA,Neighborhood Tabulation Area,4730,10,2,Brooklyn,Dyker Heights,Dyker Heights  Brooklyn,21,21,"1,840",11.4,11.4
+2019,NTA,Neighborhood Tabulation Area,4779,10,2,Brooklyn,Ocean Hill,Ocean Hill  Brooklyn,21,21,"1,360",15.5,15.5
+2019,NTA,Neighborhood Tabulation Area,526,10,1,Bronx,Highbridge,Highbridge  Bronx,22,22,"1,820",12.1,12.1
+2019,NTA,Neighborhood Tabulation Area,530,10,1,Bronx,Kingsbridge Heights,Kingsbridge Heights  Bronx,22,22,"1,420",15.5,15.5
+2019,NTA,Neighborhood Tabulation Area,562,10,1,Bronx,Woodlawn-Wakefield,Woodlawn-Wakefield  Bronx,22,22,"1,250",17.7,17.7
+2019,NTA,Neighborhood Tabulation Area,537,10,1,Bronx,Van Nest-Morris Park-Westchester Square,Van Nest-Morris Park-Westchester Square  Bronx,22,22,"1,190",18.5,18.5
+2019,NTA,Neighborhood Tabulation Area,4769,10,2,Brooklyn,Clinton Hill,Clinton Hill  Brooklyn,22,22,910,24.2,24.2
+2019,NTA,Neighborhood Tabulation Area,546,10,1,Bronx,Parkchester,Parkchester  Bronx,23,23,"1,190",19.3,19.3
+2019,NTA,Neighborhood Tabulation Area,4744,10,2,Brooklyn,Madison,Madison  Brooklyn,23,23,"1,410",16.3,16.3
+2019,NTA,Neighborhood Tabulation Area,536,10,1,Bronx,University Heights-Morris Heights,University Heights-Morris Heights  Bronx,24,24,"2,460",9.8,9.8
+2019,NTA,Neighborhood Tabulation Area,6136,10,3,Manhattan,Washington Heights South,Washington Heights South  Manhattan,24,24,"2,770",8.7,8.7
+2019,NTA,Neighborhood Tabulation Area,8537,10,5,Staten Island,Stapleton-Rosebank,Stapleton-Rosebank  Staten Island,24,24,"1,100",21.7,21.7
+2019,NTA,Neighborhood Tabulation Area,4796,10,2,Brooklyn,Rugby-Remsen Village,Rugby-Remsen Village  Brooklyn,26,26,"2,080",12.5,12.5
+2019,NTA,Neighborhood Tabulation Area,4737,10,2,Brooklyn,Park Slope-Gowanus,Park Slope-Gowanus  Brooklyn,26,26,"1,570",16.5,16.5
+2019,NTA,Neighborhood Tabulation Area,559,10,1,Bronx,Westchester-Unionport,Westchester-Unionport  Bronx,27,27,"1,140",23.7,23.7
+2019,NTA,Neighborhood Tabulation Area,4717,10,2,Brooklyn,Sheepshead Bay-Gerritsen Beach-Manhattan Beach,Sheepshead Bay-Gerritsen Beach-Manhattan Beach  Brooklyn,27,27,"2,070",13.1,13.1
+2019,NTA,Neighborhood Tabulation Area,6103,10,3,Manhattan,Central Harlem North-Polo Grounds,Central Harlem North-Polo Grounds  Manhattan,27,27,"2,560",10.5,10.5
+2019,NTA,Neighborhood Tabulation Area,8101,10,4,Queens,South Jamaica,South Jamaica  Queens,27,27,"1,850",14.6,14.6
+2019,NTA,Neighborhood Tabulation Area,8108,10,4,Queens,St. Albans,St. Albans  Queens,27,27,"1,640",16.5,16.5
+2019,NTA,Neighborhood Tabulation Area,508,10,1,Bronx,West Farms-Bronx River,West Farms-Bronx River  Bronx,28,28,"1,600",17.5,17.5
+2019,NTA,Neighborhood Tabulation Area,4795,10,2,Brooklyn,Erasmus,Erasmus  Brooklyn,28,28,"1,130",24.8,24.8
+2019,NTA,Neighborhood Tabulation Area,539,10,1,Bronx,Mott Haven-Port Morris,Mott Haven-Port Morris  Bronx,29,29,"2,700",10.7,10.7
+2019,NTA,Neighborhood Tabulation Area,563,10,1,Bronx,West Concourse,West Concourse  Bronx,29,29,"1,930",15.0,15.0
+2019,NTA,Neighborhood Tabulation Area,4781,10,2,Brooklyn,Brownsville,Brownsville  Brooklyn,29,29,"3,020",9.6,9.6
+2019,NTA,Neighborhood Tabulation Area,4773,10,2,Brooklyn,North Side-South Side,North Side-South Side  Brooklyn,29,29,"1,300",22.4,22.4
+2019,NTA,Neighborhood Tabulation Area,8122,10,4,Queens,Flushing,Flushing  Queens,29,29,"2,950",9.8,9.8
+2019,NTA,Neighborhood Tabulation Area,4750,10,2,Brooklyn,Canarsie,Canarsie  Brooklyn,30,30,"3,120",9.6,9.6
+2019,NTA,Neighborhood Tabulation Area,4731,10,2,Brooklyn,Bay Ridge,Bay Ridge  Brooklyn,30,30,"2,650",11.3,11.3
+2019,NTA,Neighborhood Tabulation Area,4791,10,2,Brooklyn,East Flatbush-Farragut,East Flatbush-Farragut  Brooklyn,30,30,"1,640",18.3,18.3
+2019,NTA,Neighborhood Tabulation Area,8115,10,4,Queens,Far Rockaway-Bayswater,Far Rockaway-Bayswater  Queens,30,30,"2,430",12.4,12.4
+2019,NTA,Neighborhood Tabulation Area,8131,10,4,Queens,Hunters Point-Sunnyside-West Maspeth,Hunters Point-Sunnyside-West Maspeth  Queens,30,30,"2,300",13.0,13.0
+2019,NTA,Neighborhood Tabulation Area,8170,10,4,Queens,Astoria,Astoria  Queens,30,30,"2,170",13.8,13.8
+2019,NTA,Neighborhood Tabulation Area,8522,10,5,Staten Island,West New Brighton-New Brighton-St. George,West New Brighton-New Brighton-St. George  Staten Island,30,30,"1,470",20.4,20.4
+2019,NTA,Neighborhood Tabulation Area,555,10,1,Bronx,Soundview-Bruckner,Soundview-Bruckner  Bronx,31,31,"1,810",17.1,17.1
+2019,NTA,Neighborhood Tabulation Area,8163,10,4,Queens,Woodside,Woodside  Queens,31,31,"1,500",20.6,20.6
+2019,NTA,Neighborhood Tabulation Area,4732,10,2,Brooklyn,Sunset Park West,Sunset Park West  Brooklyn,32,32,"2,390",13.4,13.4
+2019,NTA,Neighborhood Tabulation Area,4725,10,2,Brooklyn,Homecrest,Homecrest  Brooklyn,32,32,"2,050",15.6,15.6
+2019,NTA,Neighborhood Tabulation Area,8134,10,4,Queens,Queens Village,Queens Village  Queens,32,32,"1,700",18.8,18.8
+2019,NTA,Neighborhood Tabulation Area,543,10,1,Bronx,Norwood,Norwood  Bronx,34,34,"2,050",16.6,16.6
+2019,NTA,Neighborhood Tabulation Area,8125,10,4,Queens,Corona,Corona  Queens,34,34,"2,920",11.7,11.7
+2019,NTA,Neighborhood Tabulation Area,4727,10,2,Brooklyn,Bath Beach,Bath Beach  Brooklyn,36,36,"1,450",24.9,24.9
+2019,NTA,Neighborhood Tabulation Area,544,10,1,Bronx,Williamsbridge-Olinville,Williamsbridge-Olinville  Bronx,37,37,"2,320",15.9,15.9
+2019,NTA,Neighborhood Tabulation Area,4758,10,2,Brooklyn,Flatlands,Flatlands  Brooklyn,38,38,"2,180",17.4,17.4
+2019,NTA,Neighborhood Tabulation Area,4763,10,2,Brooklyn,Crown Heights South,Crown Heights South  Brooklyn,38,38,"1,330",28.5,28.5
+2019,NTA,Neighborhood Tabulation Area,8135,10,4,Queens,Briarwood-Jamaica Hills,Briarwood-Jamaica Hills  Queens,38,38,"1,730",22.0,22.0
+2019,NTA,Neighborhood Tabulation Area,514,10,1,Bronx,East Concourse-Concourse Village,East Concourse-Concourse Village  Bronx,40,40,"2,910",13.7,13.7
+2019,NTA,Neighborhood Tabulation Area,541,10,1,Bronx,Mount Hope,Mount Hope  Bronx,40,40,"2,590",15.4,15.4
+2019,NTA,Neighborhood Tabulation Area,4760,10,2,Brooklyn,Prospect Lefferts Gardens-Wingate,Prospect Lefferts Gardens-Wingate  Brooklyn,40,40,"2,090",19.2,19.2
+2019,NTA,Neighborhood Tabulation Area,8153,10,4,Queens,Woodhaven,Woodhaven  Queens,40,40,"2,660",15.0,15.0
+2019,NTA,Neighborhood Tabulation Area,4729,10,2,Brooklyn,Bensonhurst East,Bensonhurst East  Brooklyn,41,41,"2,620",15.6,15.6
+2019,NTA,Neighborhood Tabulation Area,8155,10,4,Queens,South Ozone Park,South Ozone Park  Queens,41,41,"2,840",14.5,14.5
+2019,NTA,Neighborhood Tabulation Area,4735,10,2,Brooklyn,Stuyvesant Heights,Stuyvesant Heights  Brooklyn,45,45,"1,960",22.9,22.9
+2019,NTA,Neighborhood Tabulation Area,505,10,1,Bronx,Bedford Park-Fordham North,Bedford Park-Fordham North  Bronx,46,46,"2,570",17.9,17.9
+2019,NTA,Neighborhood Tabulation Area,4777,10,2,Brooklyn,Bushwick North,Bushwick North  Brooklyn,47,47,"2,510",18.7,18.7
+2019,NTA,Neighborhood Tabulation Area,4783,10,2,Brooklyn,Cypress Hills-City Line,Cypress Hills-City Line  Brooklyn,47,47,"2,500",18.8,18.8
+2019,NTA,Neighborhood Tabulation Area,4778,10,2,Brooklyn,Bushwick South,Bushwick South  Brooklyn,49,49,"2,500",19.6,19.6
+2019,NTA,Neighborhood Tabulation Area,8129,10,4,Queens,Elmhurst,Elmhurst  Queens,50,50,"3,790",13.2,13.2
+2019,NTA,Neighborhood Tabulation Area,4741,10,2,Brooklyn,Kensington-Ocean Parkway,Kensington-Ocean Parkway  Brooklyn,53,53,"1,480",35.7,35.7
+2019,NTA,Neighborhood Tabulation Area,4782,10,2,Brooklyn,East New York,East New York  Brooklyn,54,54,"4,630",11.7,11.7
+2019,NTA,Neighborhood Tabulation Area,8126,10,4,Queens,North Corona,North Corona  Queens,54,54,"3,030",17.8,17.8
+2019,NTA,Neighborhood Tabulation Area,8161,10,4,Queens,Jamaica,Jamaica  Queens,56,56,"3,270",17.1,17.1
+2019,NTA,Neighborhood Tabulation Area,4728,10,2,Brooklyn,Bensonhurst West,Bensonhurst West  Brooklyn,59,59,"3,870",15.2,15.2
+2019,NTA,Neighborhood Tabulation Area,8128,10,4,Queens,Jackson Heights,Jackson Heights  Queens,59,59,"4,140",14.2,14.2
+2019,NTA,Neighborhood Tabulation Area,8120,10,4,Queens,Ridgewood,Ridgewood  Queens,60,60,"3,130",19.1,19.1
+2019,NTA,Neighborhood Tabulation Area,4761,10,2,Brooklyn,Crown Heights North,Crown Heights North  Brooklyn,62,62,"3,420",18.1,18.1
+2019,NTA,Neighborhood Tabulation Area,4734,10,2,Brooklyn,Sunset Park East,Sunset Park East  Brooklyn,63,63,"5,700",11.0,11.0
+2019,NTA,Neighborhood Tabulation Area,4775,10,2,Brooklyn,Bedford,Bedford  Brooklyn,65,65,"2,920",22.3,22.3
+2019,NTA,Neighborhood Tabulation Area,8154,10,4,Queens,Richmond Hill,Richmond Hill  Queens,66,66,"2,770",23.9,23.9
+2019,NTA,Neighborhood Tabulation Area,4719,10,2,Brooklyn,Brighton Beach,Brighton Beach  Brooklyn,73,73,"1,560",46.8,46.8
+2019,NTA,Neighborhood Tabulation Area,4743,10,2,Brooklyn,Midwood,Midwood  Brooklyn,86,86,"2,370",36.2,36.2
+2019,NTA,Neighborhood Tabulation Area,4742,10,2,Brooklyn,Flatbush,Flatbush  Brooklyn,139,139,"4,240",32.8,32.8
+2019,NTA,Neighborhood Tabulation Area,4772,10,2,Brooklyn,Williamsburg,Williamsburg  Brooklyn,142,142,"2,040",69.7,69.7
+2019,NTA,Neighborhood Tabulation Area,4788,10,2,Brooklyn,Borough Park,Borough Park  Brooklyn,216,216,"5,610",38.5,38.5
+2019,NTA,Neighborhood Tabulation Area,6150,10,3,Manhattan,Stuyvesant Town-Cooper Village,Stuyvesant Town-Cooper Village  Manhattan,0*,0,260,0.0*,0.0
+2019,NTA,Neighborhood Tabulation Area,4793,10,2,Brooklyn,Starrett City,Starrett City  Brooklyn,1*,1,370,2.7*,2.7
+2019,NTA,Neighborhood Tabulation Area,8548,10,5,Staten Island,Arden Heights,Arden Heights  Staten Island,1*,1,550,1.8*,1.8
+2019,NTA,Neighborhood Tabulation Area,8532,10,5,Staten Island,Rossville-Woodrow,Rossville-Woodrow  Staten Island,1*,1,380,2.6*,2.6
+2019,NTA,Neighborhood Tabulation Area,4723,10,2,Brooklyn,West Brighton,West Brighton  Brooklyn,2*,2,340,5.9*,5.9
+2019,NTA,Neighborhood Tabulation Area,6117,10,3,Manhattan,Midtown-Midtown South,Midtown-Midtown South  Manhattan,2*,2,340,5.9*,5.9
+2019,NTA,Neighborhood Tabulation Area,6121,10,3,Manhattan,Gramercy,Gramercy  Manhattan,2*,2,200,9.9*,9.9
+2019,NTA,Neighborhood Tabulation Area,6125,10,3,Manhattan,Battery Park City-Lower Manhattan,Battery Park City-Lower Manhattan  Manhattan,2*,2,"1,070",1.9*,1.9
+2019,NTA,Neighborhood Tabulation Area,8148,10,4,Queens,Auburndale,Auburndale  Queens,2*,2,570,3.5*,3.5
+2019,NTA,Neighborhood Tabulation Area,8145,10,4,Queens,Douglas Manor-Douglaston-Little Neck,Douglas Manor-Douglaston-Little Neck  Queens,2*,2,540,3.7*,3.7
+2019,NTA,Neighborhood Tabulation Area,8147,10,4,Queens,Ft. Totten-Bay Terrace-Clearview,Ft. Totten-Bay Terrace-Clearview  Queens,2*,2,510,3.9*,3.9
+2019,NTA,Neighborhood Tabulation Area,8511,10,5,Staten Island,Charleston-Richmond Valley-Tottenville,Charleston-Richmond Valley-Tottenville  Staten Island,2*,2,430,4.6*,4.6
+2019,NTA,Neighborhood Tabulation Area,8514,10,5,Staten Island,Grasmere-Arrochar-Ft. Wadsworth,Grasmere-Arrochar-Ft. Wadsworth  Staten Island,2*,2,390,5.2*,5.2
+2019,NTA,Neighborhood Tabulation Area,513,10,1,Bronx,Co-op City,Co-op City  Bronx,3*,3,890,3.4*,3.4
+2019,NTA,Neighborhood Tabulation Area,6120,10,3,Manhattan,Murray Hill-Kips Bay,Murray Hill-Kips Bay  Manhattan,3*,3,610,4.9*,4.9
+2019,NTA,Neighborhood Tabulation Area,8157,10,4,Queens,Lindenwood-Howard Beach,Lindenwood-Howard Beach  Queens,3*,3,610,4.9*,4.9
+2019,NTA,Neighborhood Tabulation Area,8554,10,5,Staten Island,Great Kills,Great Kills  Staten Island,3*,3,780,3.8*,3.8
+2019,NTA,Neighborhood Tabulation Area,8501,10,5,Staten Island,Annadale-Huguenot-Prince's Bay-Eltingville,Annadale-Huguenot-Prince's Bay-Eltingville  Staten Island,3*,3,490,6.2*,6.2
+2019,NTA,Neighborhood Tabulation Area,8525,10,5,Staten Island,Oakwood-Oakwood Beach,Oakwood-Oakwood Beach  Staten Island,3*,3,420,7.1*,7.1
+2019,NTA,Neighborhood Tabulation Area,510,10,1,Bronx,Pelham Bay-Country Club-City Island,Pelham Bay-Country Club-City Island  Bronx,4*,4,650,6.2*,6.2
+2019,NTA,Neighborhood Tabulation Area,6140,10,3,Manhattan,Upper East Side-Carnegie Hill,Upper East Side-Carnegie Hill  Manhattan,4*,4,830,4.8*,4.8
+2019,NTA,Neighborhood Tabulation Area,6119,10,3,Manhattan,Turtle Bay-East Midtown,Turtle Bay-East Midtown  Manhattan,4*,4,760,5.2*,5.2
+2019,NTA,Neighborhood Tabulation Area,6122,10,3,Manhattan,East Village,East Village  Manhattan,4*,4,240,16.8*,16.8
+2019,NTA,Neighborhood Tabulation Area,6132,10,3,Manhattan,Yorkville,Yorkville  Manhattan,4*,4,"1,370",2.9*,2.9
+2019,NTA,Neighborhood Tabulation Area,8149,10,4,Queens,Whitestone,Whitestone  Queens,4*,4,800,5.0*,5.0
+2019,NTA,Neighborhood Tabulation Area,8142,10,4,Queens,Oakland Gardens,Oakland Gardens  Queens,4*,4,730,5.4*,5.4
+2019,NTA,Neighborhood Tabulation Area,8146,10,4,Queens,Bayside-Bayside Hills,Bayside-Bayside Hills  Queens,4*,4,"1,040",3.8*,3.8
+2019,NTA,Neighborhood Tabulation Area,8524,10,5,Staten Island,Todt Hill-Emerson Hill-Heartland Village-Lighthouse Hill,Todt Hill-Emerson Hill-Heartland Village-Lighthouse Hill  Staten Island,4*,4,660,6.1*,6.1
+2019,NTA,Neighborhood Tabulation Area,8507,10,5,Staten Island,Westerleigh,Westerleigh  Staten Island,4*,4,610,6.6*,6.6
+2019,NTA,Neighborhood Tabulation Area,8545,10,5,Staten Island,New Dorp-Midland Beach,New Dorp-Midland Beach  Staten Island,4*,4,540,7.4*,7.4
+2019,NTA,Neighborhood Tabulation Area,522,10,1,Bronx,North Riverdale-Fieldston-Riverdale,North Riverdale-Fieldston-Riverdale  Bronx,5*,5,760,6.6*,6.6
+2019,NTA,Neighborhood Tabulation Area,4740,10,2,Brooklyn,Windsor Terrace,Windsor Terrace  Brooklyn,5*,5,470,10.7*,10.7
+2019,NTA,Neighborhood Tabulation Area,6115,10,3,Manhattan,Clinton,Clinton  Manhattan,5*,5,560,9.0*,9.0
